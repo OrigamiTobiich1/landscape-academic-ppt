@@ -1,0 +1,4 @@
+interface:
+  display_name: "风景园林学术汇报助手"
+  short_description: "风景园林案例、论文、组会与规划设计的可编辑学术演示文稿"
+  default_prompt: "使用 $landscape-academic-ppt 将我提供的风景园林资料制作成可编辑、逐页标注来源的 PPTX。"

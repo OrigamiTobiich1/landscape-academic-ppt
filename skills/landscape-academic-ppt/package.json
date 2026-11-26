@@ -1,0 +1,16 @@
+{
+  "name": "landscape-academic-ppt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local PPTX builder for the landscape-academic-ppt agent skill",
+  "license": "MIT",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "image-size": "1.2.1",
+    "jszip": "3.10.1",
+    "pptxgenjs": "4.0.1"
+  }
+}
